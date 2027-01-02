@@ -1,16 +1,16 @@
 {
-  "gain": "+79.8%",
-  "monthly": "+4.07%",
-  "last_month": "+3.77%",
+  "gain": "+68.2%",
+  "monthly": "+3.54%",
+  "last_month": "-2.89%",
   "months": "15",
-  "winrate": "65.5%",
-  "trades_won": 1244,
-  "trades_lost": 655,
-  "trades_total": 1899,
+  "winrate": "65.3%",
+  "trades_won": 1250,
+  "trades_lost": 664,
+  "trades_total": 1914,
   "drawdown": "-39.9%",
-  "balance": "$7,465.21",
-  "profit": "$2,868.37",
-  "last_updated": "2026-12-26 09:07",
+  "balance": "$6,986.39",
+  "profit": "$2,389.53",
+  "last_updated": "2027-01-02 09:03",
   "account_name": "RYCX AXI",
   "currency": "USD",
   "chart_data": [
@@ -72,7 +72,7 @@
     },
     {
       "date": "Dez/26",
-      "value": 79.76
+      "value": 68.23
     }
   ]
 }
